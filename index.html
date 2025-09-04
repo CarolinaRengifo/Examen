@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="header">
+      <h6>Adopta Tú Árbol</h6>
+      <button onclick="history.back()">⬅</button>
+      <button onclick="history.forward()">➡</button>
+      <button onclick="cerrarVentana()">❌</button>
+      <button onclick="irInicio()">🏠</button>
+      <input
+        type="text"
+        id="search"
+        placeholder="http://127.0.0.1:5500/index.html"
+      />
+      <button onclick="alert('Función de búsqueda aún no implementada')">
+        🔍
+      </button>
+    </div>
+    <div class="header1">
+      <h3>Tu plataforma favorita de adopcion de arboles</h3>
+    </div>
+
+    <div class="container">
+      <h1 class="logo"><span>Adopta </span> Tu Árbol</h1>
+      <button class="adopt-button">Adoptar</button>
+      <button class="donate-button">Donar</button>
+    </div>
+
+    <div class="container1">
+      <h2>Mostrando: Arboles Frutales</h2>
+      <div class="dropdown">
+        <button class="dropbtn" id="dropdownBtn">
+          Todos los árboles frutales⬇
+        </button>
+        <div class="dropdown-content">
+          <a href="#" onclick="seleccionar(this)">Árboles Frutales</a>
+          <a href="#" onclick="seleccionar(this)">Árboles Jamaica</a>
+          <a href="#" onclick="seleccionar(this)">Árboles Ornamentales</a>
+          <a href="#" onclick="seleccionar(this)">Todos los árboles frutales</a>
+        </div>
+      </div>
+    </div>
+    <div class="arboles-container">
+      <div class="container3">
+        <img src="img/alamo.jpg" alt="alamo" />
+        <div class="arbol-texto">
+          <h2>Alamo</h2>
+          <p>
+            Arbol caudicifolio, de hojas anchas<br />
+            y con largos pecíolos.
+          </p>
+          <div class="arbol-botones">
+            <button class="adoptarBtn" onclick="cambiarEstado(this)">
+              Adoptar
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="container4">
+        <img src="img/fresno.jpg" alt="alamo" />
+        <div class="arbol-texto">
+          <h2>Fresno</h2>
+          <p>
+            Arbol con tronco recto y cilindrico, <br />
+            con amplia copa
+          </p>
+          <div class="arbol-botones">
+            <button class="adoptarBtn" onclick="cambiarEstado(this)">
+              Adoptar
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="container5">
+        <img src="img/pino.jpg" alt="alamo" />
+        <div class="arbol-texto">
+          <h2>Pino</h2>
+          <p>
+            Arbol de la familia de las abietaceas, <br />
+            de tronco elevado, recto
+          </p>
+          <div class="arbol-botones">
+            <button class="adoptarBtn" onclick="cambiarEstado(this)">
+              Adoptar
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="container6">
+        <img src="img/jacaranda.jpg" alt="alamo" />
+        <div class="arbol-texto">
+          <h2>Jacaranda</h2>
+          <p>
+            Arbol de copa extendida y <br />
+            redondeado con flores
+          </p>
+          <div class="arbol-botones">
+            <button class="adoptarBtn" onclick="cambiarEstado(this)">
+              Adoptar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="col">
+        <h1>Contactos</h1>
+        <p>Av Principal #123</p>
+        <p>Ciudad Palma, 10000</p>
+        <p>Chile</p>
+      </div>
+
+      <div class="col">
+        <p>Inicio</p>
+        <p>Sobre Nosotros</p>
+        <p>Adopta un Arbol</p>
+      </div>
+
+      <div class="col">
+        <p>Contacto</p>
+        <p>Patrocinadores</p>
+        <p>Proyecto</p>
+      </div>
+
+      <div class="suscribete">
+        <h1>Suscríbete</h1>
+        <form>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="usuario@correo.com"
+            required
+          />
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </footer>
+  </body>
+</html>
